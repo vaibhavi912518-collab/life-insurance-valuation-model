@@ -7,7 +7,6 @@ This project is an educational portfolio case study. It is not a production pric
 ## Contents
 
 - [`Life Insurance Valuation Model.xlsx`](Life%20Insurance%20Valuation%20Model.xlsx) - interactive actuarial model
-- [`Life_Insurance_Valuation_Project_Report.pdf`](Life_Insurance_Valuation_Project_Report.pdf) - project overview and methodology
 - [`R_Validation/`](R_Validation) - independent R cross-validation script and test data
 
 ## Workbook
@@ -88,7 +87,7 @@ The script covers:
 - A zero-interest-rate case
 - A Makeham-mortality case
 
-Five test scenarios are included for independent R cross-validation. The results can be verified by running the supplied R script, with the largest reported difference no greater than Rs 0.00000001.
+Five test scenarios are included for independent R cross-validation. The script reports the difference between the recalculated R results and the saved Excel results for each scenario.
 
 ## Requirements
 
