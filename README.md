@@ -88,7 +88,7 @@ The script covers:
 - A zero-interest-rate case
 - A Makeham-mortality case
 
-All five supplied cases pass, with the largest reported difference no greater than Rs 0.00000001.
+Five test scenarios are included for independent R cross-validation. The results can be verified by running the supplied R script, with the largest reported difference no greater than Rs 0.00000001.
 
 ## Requirements
 
